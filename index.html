@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campaña Jurídica: Por una Niñez Plena y Confortable - JBG Firma Legal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chosen Palette: Warm Neutral Tones -->
+    <!-- Application Structure Plan: A single-page, vertical-scrolling landing page designed for persuasion and conversion. The structure guides the user logically from their problem (inability to afford legal fees) to the firm's unique solution (deferred payment). It starts with a strong hero section, builds empathy, details the benefits with an interactive calculator to make the offer tangible, clarifies the process to build trust, and ends with a clear call to action. This linear, narrative flow is more effective for marketing than a dashboard structure, as the goal is to lead the user to a single action: contact the firm. -->
+    <!-- Visualization & Content Choices: The main "visualization" is an interactive calculator. Report Info: "honorarios por ningún motivo será mayor al 25%". Goal: Make this abstract percentage tangible and less intimidating. Viz/Presentation: An HTML range slider and a text output field. Interaction: User drags the slider to input a potential child support amount, and the output text dynamically updates to show the maximum monthly fee. Justification: This interactive element directly engages the user with the core value proposition, enhancing understanding and trust far more than static text. Library/Method: Vanilla JavaScript. Other "visualizations" are structural, using icons (Unicode) and styled cards (HTML/CSS) to organize the benefits clearly. This supports the persuasive flow of the application. -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800">
+
+    <header class="bg-white/80 backdrop-blur-lg fixed top-0 left-0 right-0 z-10 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-xl font-bold text-stone-700">JBG Firma Legal</a>
+                </div>
+                <nav class="hidden md:flex md:space-x-8">
+                    <a href="#campana" class="text-stone-600 hover:text-amber-700 transition">La Campaña</a>
+                    <a href="#beneficios" class="text-stone-600 hover:text-amber-700 transition">Beneficios</a>
+                    <a href="#proceso" class="text-stone-600 hover:text-amber-700 transition">Nuestro Proceso</a>
+                    <a href="#contacto" class="text-stone-600 hover:text-amber-700 transition">Contacto</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="pt-24 pb-16 bg-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <p class="text-amber-700 font-semibold">Campaña Jurídica</p>
+                <h1 class="text-4xl md:text-6xl font-extrabold text-stone-900 mt-2 leading-tight">
+                    Por una Niñez Plena y Confortable
+                </h1>
+                <p class="mt-6 max-w-3xl mx-auto text-lg text-stone-600">
+                    Garantizamos el derecho de tus hijos a recibir la pensión alimenticia que merecen, sin que tengas que preocuparte por los honorarios iniciales. Tu tranquilidad es nuestra misión.
+                </p>
+                <p class="mt-4 text-md italic text-stone-500">“Sin Justicia no tenemos Libertad”</p>
+                <div class="mt-8">
+                    <a href="#contacto" class="inline-block bg-amber-700 text-white font-bold py-3 px-8 rounded-lg shadow-lg hover:bg-amber-800 transition-transform transform hover:scale-105">
+                        Inicia el proceso hoy
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="campana" class="py-20 bg-stone-100">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-3xl font-bold text-stone-900">¿Tu hijo tiene derecho a recibir alimentos?</h2>
+                    <p class="mt-4 max-w-3xl mx-auto text-lg text-stone-600">
+                        En JBG Firma Legal entendemos lo difícil que es afrontar la falta de apoyo económico. Sabemos que tu prioridad es el bienestar de tus hijos. Por eso hemos creado una campaña enfocada en juicios de Guarda, Custodia y Alimentos, eliminando la barrera económica para que puedas acceder a la justicia.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="beneficios" class="py-20 bg-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-3xl font-bold text-stone-900">Un plan diseñado para tu situación</h2>
+                    <p class="mt-4 max-w-3xl mx-auto text-lg text-stone-600">
+                        Nuestra campaña se basa en tres beneficios claros y directos, pensados para darte seguridad y confianza durante todo el proceso.
+                    </p>
+                </div>
+
+                <div class="mt-12 grid gap-8 md:grid-cols-3">
+                    <div class="bg-stone-50 p-8 rounded-xl shadow-md border border-stone-200 hover:shadow-xl hover:border-amber-600 transition">
+                        <div class="text-4xl text-amber-700">🚫</div>
+                        <h3 class="mt-4 text-xl font-bold">Sin Pago Inicial de Honorarios</h3>
+                        <p class="mt-2 text-stone-600">No pagas nuestros honorarios hasta que **comiences a recibir la pensión alimenticia**. Tu dinero debe ser para las necesidades de tus hijos, no para costos legales iniciales.</p>
+                    </div>
+                    <div class="bg-stone-50 p-8 rounded-xl shadow-md border border-stone-200 hover:shadow-xl hover:border-amber-600 transition">
+                        <div class="text-4xl text-amber-700">⚖️</div>
+                        <h3 class="mt-4 text-xl font-bold">Pago Justo y Flexible</h3>
+                        <p class="mt-2 text-stone-600">Nuestros honorarios nunca serán mayores al **25% del monto** que recibas. El pago se ajusta a la forma y periodicidad en que recibas la pensión, sin complicaciones.</p>
+                    </div>
+                    <div class="bg-stone-50 p-8 rounded-xl shadow-md border border-stone-200 hover:shadow-xl hover:border-amber-600 transition">
+                        <div class="text-4xl text-amber-700">📄</div>
+                        <h3 class="mt-4 text-xl font-bold">Solo Gastos de Tramitación</h3>
+                        <p class="mt-2 text-stone-600">Para iniciar, solo necesitas cubrir los gastos esenciales para la tramitación del juicio. Nos encargamos del resto, asegurando un proceso transparente y sin cargas financieras pesadas.</p>
+                    </div>
+                </div>
+
+                <div class="mt-20 bg-stone-100 p-8 rounded-xl border border-stone-200">
+                     <h3 class="text-center text-2xl font-bold text-stone-900">Calcula tu pago máximo de honorarios</h3>
+                     <p class="text-center mt-2 text-stone-600">Usa esta herramienta interactiva para entender cómo funcionarían nuestros honorarios. Es simple y transparente.</p>
+                     <div class="max-w-xl mx-auto mt-6">
+                        <label for="pension-slider" class="block font-medium text-stone-700">Monto mensual de la pensión (MXN):</label>
+                        <input type="range" id="pension-slider" min="1000" max="30000" value="5000" step="500" class="w-full h-2 bg-stone-200 rounded-lg appearance-none cursor-pointer accent-amber-700 mt-2">
+                        <div class="flex justify-between text-sm text-stone-500 mt-1">
+                            <span>$1,000</span>
+                            <span>$30,000</span>
+                        </div>
+                        <div class="mt-6 text-center bg-white p-6 rounded-lg shadow-inner">
+                            <p class="text-stone-600">Si recibes una pensión de:</p>
+                            <p id="pension-amount" class="text-3xl font-bold text-amber-800 my-2">$5,000.00</p>
+                            <p class="text-stone-600">Tu pago máximo de honorarios sería:</p>
+                            <p id="fee-amount" class="text-3xl font-bold text-stone-900 mt-2">$1,250.00</p>
+                        </div>
+                     </div>
+                </div>
+
+            </div>
+        </section>
+        
+        <section id="proceso" class="py-20 bg-stone-100">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-3xl font-bold text-stone-900">Nuestro Proceso Simplificado</h2>
+                    <p class="mt-4 max-w-3xl mx-auto text-lg text-stone-600">
+                        Te guiamos en cada paso del camino para que el proceso sea claro y sin estrés.
+                    </p>
+                </div>
+                <div class="mt-12 max-w-2xl mx-auto">
+                    <div class="space-y-8 relative before:absolute before:inset-0 before:ml-5 before:h-full before:w-0.5 before:bg-stone-200">
+                        <div class="relative flex items-center">
+                            <div class="z-10 flex items-center justify-center w-10 h-10 rounded-full bg-amber-700 text-white font-bold shrink-0">1</div>
+                            <div class="ml-6">
+                                <h4 class="font-bold text-lg">Consulta Inicial Gratuita</h4>
+                                <p class="mt-1 text-stone-600">Nos contactas, evaluamos tu caso y te explicamos el plan de acción sin costo alguno.</p>
+                            </div>
+                        </div>
+                        <div class="relative flex items-center">
+                            <div class="z-10 flex items-center justify-center w-10 h-10 rounded-full bg-amber-700 text-white font-bold shrink-0">2</div>
+                            <div class="ml-6">
+                                <h4 class="font-bold text-lg">Inicio del Juicio</h4>
+                                <p class="mt-1 text-stone-600">Con los gastos de trámite cubiertos, presentamos la demanda y damos seguimiento puntual.</p>
+                            </div>
+                        </div>
+                        <div class="relative flex items-center">
+                            <div class="z-10 flex items-center justify-center w-10 h-10 rounded-full bg-amber-700 text-white font-bold shrink-0">3</div>
+                            <div class="ml-6">
+                                <h4 class="font-bold text-lg">Resolución y Cobro</h4>
+                                <p class="mt-1 text-stone-600">Una vez que el juez dicta la sentencia, tu hijo comienza a recibir la pensión alimenticia.</p>
+                            </div>
+                        </div>
+                         <div class="relative flex items-center">
+                            <div class="z-10 flex items-center justify-center w-10 h-10 rounded-full bg-amber-700 text-white font-bold shrink-0">4</div>
+                            <div class="ml-6">
+                                <h4 class="font-bold text-lg">Pago de Honorarios</h4>
+                                <p class="mt-1 text-stone-600">Solo en este punto, comienzas a cubrir nuestros honorarios de forma justa y flexible, como acordamos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="py-20 bg-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl font-bold text-stone-900">Es momento de actuar por el futuro de tus hijos.</h2>
+                <p class="mt-4 max-w-3xl mx-auto text-lg text-stone-600">
+                    No dejes pasar más tiempo. Contáctanos hoy mismo para una consulta confidencial y sin compromiso. En JBG Firma Legal, estamos listos para luchar por la justicia que tu familia merece.
+                </p>
+                <div class="mt-10">
+                    <a href="mailto:contacto@jbgfirmalegal.com?subject=Información sobre la Campaña de Alimentos" class="inline-block bg-amber-700 text-white font-bold py-4 px-10 rounded-lg shadow-lg hover:bg-amber-800 transition-transform transform hover:scale-105">
+                        Agenda tu consulta gratuita
+                    </a>
+                </div>
+                 <div class="mt-12 text-stone-600">
+                    <p class="font-semibold">O contáctanos directamente:</p>
+                    <p class="mt-2">Email: <a href="mailto:contacto@jbgfirmalegal.com" class="text-amber-700 hover:underline">contacto@jbgfirmalegal.com</a></p>
+                    <p>Teléfono: <a href="tel:+525512345678" class="text-amber-700 hover:underline">(55) 1234-5678</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-stone-800 text-white py-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-stone-400">
+            <p>&copy; 2025 JBG Firma Legal, Abogados & Peritos. Todos los derechos reservados.</p>
+            <p class="mt-2 text-sm">“Sin Justicia no tenemos Libertad”</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const slider = document.getElementById('pension-slider');
+            const pensionAmountEl = document.getElementById('pension-amount');
+            const feeAmountEl = document.getElementById('fee-amount');
+
+            const formatCurrency = (value) => {
+                return new Intl.NumberFormat('es-MX', {
+                    style: 'currency',
+                    currency: 'MXN'
+                }).format(value);
+            };
+
+            const updateCalculator = () => {
+                const pensionValue = parseFloat(slider.value);
+                const feeValue = pensionValue * 0.25;
+
+                pensionAmountEl.textContent = formatCurrency(pensionValue);
+                feeAmountEl.textContent = formatCurrency(feeValue);
+            };
+
+            slider.addEventListener('input', updateCalculator);
+
+            updateCalculator();
+
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
